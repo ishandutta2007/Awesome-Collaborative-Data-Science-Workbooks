@@ -56,93 +56,93 @@ This repository tracks the leading **SaaS platforms** and **open-source GitHub p
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Apache Airflow](https://github.com/apache/airflow)** [![GitHub stars](https://img.shields.io/github/stars/apache/airflow?style=social&color=white)](https://github.com/apache/airflow/stargazers)  
+- **[Apache Airflow](https://github.com/apache/airflow)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/airflow?style=social&color=white)](https://github.com/apache/airflow/stargazers)  
   Workflow orchestration platform for authoring, scheduling, and monitoring DAG-based data pipelines and automated notebook runs.
 
-- **[Streamlit](https://github.com/streamlit/streamlit)** [![GitHub stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
+- **[Streamlit](https://github.com/streamlit/streamlit)** [![GitHub_Stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
   Open-source Python framework for turning exploratory data scripts and workbooks into shareable interactive web applications.
 
-- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
   High-performance in-process analytical SQL database engine widely embedded inside local and cloud data science workbooks.
 
-- **[Polars](https://github.com/pola-rs/polars)** [![GitHub stars](https://img.shields.io/github/stars/pola-rs/polars?style=social&color=white)](https://github.com/pola-rs/polars/stargazers)  
+- **[Polars](https://github.com/pola-rs/polars)** [![GitHub_Stars](https://img.shields.io/github/stars/pola-rs/polars?style=social&color=white)](https://github.com/pola-rs/polars/stargazers)  
   Lightning-fast DataFrame library powered by Rust and Apache Arrow for multi-threaded data manipulation in notebooks.
 
-- **[marimo](https://github.com/marimo-team/marimo)** [![GitHub stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
+- **[marimo](https://github.com/marimo-team/marimo)** [![GitHub_Stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
   Reactive Python workbook stored as pure `.py` files that automatically tracks cell dependencies as a DAG—eliminating hidden state and enabling Git-friendly collaboration.
 
-- **[Dagster](https://github.com/dagster-io/dagster)** [![GitHub stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
+- **[Dagster](https://github.com/dagster-io/dagster)** [![GitHub_Stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
   Cloud-native data orchestrator with software-defined assets, data lineage, and native integration for materializing notebook outputs.
 
-- **[DVC (Data Version Control)](https://github.com/iterative/dvc)** [![GitHub stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
+- **[DVC (Data Version Control)](https://github.com/iterative/dvc)** [![GitHub_Stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
   Git-native data and ML model versioning system enabling reproducible experiments and pipeline tracking alongside workbooks.
 
-- **[Kubeflow](https://github.com/kubeflow/kubeflow)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/kubeflow?style=social&color=white)](https://github.com/kubeflow/kubeflow/stargazers)  
+- **[Kubeflow](https://github.com/kubeflow/kubeflow)** [![GitHub_Stars](https://img.shields.io/github/stars/kubeflow/kubeflow?style=social&color=white)](https://github.com/kubeflow/kubeflow/stargazers)  
   Cloud-native ML platform for Kubernetes featuring Kubeflow Notebooks to launch isolated JupyterLab, RStudio, and VS Code containers with shared volumes and GPUs.
 
-- **[JupyterLab](https://github.com/jupyterlab/jupyterlab)** [![GitHub stars](https://img.shields.io/github/stars/jupyterlab/jupyterlab?style=social&color=white)](https://github.com/jupyterlab/jupyterlab/stargazers)  
+- **[JupyterLab](https://github.com/jupyterlab/jupyterlab)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyterlab/jupyterlab?style=social&color=white)](https://github.com/jupyterlab/jupyterlab/stargazers)  
   Extensible web-based interactive development environment for computational notebooks, code, and data featuring built-in Yjs real-time collaboration (RTC).
 
-- **[Kedro](https://github.com/kedro-org/kedro)** [![GitHub stars](https://img.shields.io/github/stars/kedro-org/kedro?style=social&color=white)](https://github.com/kedro-org/kedro/stargazers)  
+- **[Kedro](https://github.com/kedro-org/kedro)** [![GitHub_Stars](https://img.shields.io/github/stars/kedro-org/kedro?style=social&color=white)](https://github.com/kedro-org/kedro/stargazers)  
   Open-source Python framework bringing software engineering modularity and visual DAG lineage (via Kedro-Viz) to data science workbooks.
 
-- **[JupyterHub](https://github.com/jupyterhub/jupyterhub)** [![GitHub stars](https://img.shields.io/github/stars/jupyterhub/jupyterhub?style=social&color=white)](https://github.com/jupyterhub/jupyterhub/stargazers)  
+- **[JupyterHub](https://github.com/jupyterhub/jupyterhub)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyterhub/jupyterhub?style=social&color=white)](https://github.com/jupyterhub/jupyterhub/stargazers)  
   Multi-user server that spawns, manages, and proxies isolated single-user data science workbook servers for enterprise teams, research labs, and classrooms.
 
-- **[Jupytext](https://github.com/mwouts/jupytext)** [![GitHub stars](https://img.shields.io/github/stars/mwouts/jupytext?style=social&color=white)](https://github.com/mwouts/jupytext/stargazers)  
+- **[Jupytext](https://github.com/mwouts/jupytext)** [![GitHub_Stars](https://img.shields.io/github/stars/mwouts/jupytext?style=social&color=white)](https://github.com/mwouts/jupytext/stargazers)  
   Essential synchronization plugin pairing `.ipynb` workbooks with clean Markdown, MyST, or Python/R scripts for effortless Git pull-request reviews.
 
-- **[Evidence](https://github.com/evidence-dev/evidence)** [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+- **[Evidence](https://github.com/evidence-dev/evidence)** [![GitHub_Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   Code-driven analytical workbook framework combining SQL queries and Markdown templates to build reactive, Git-versioned business intelligence apps.
 
-- **[Apache Zeppelin](https://github.com/apache/zeppelin)** [![GitHub stars](https://img.shields.io/github/stars/apache/zeppelin?style=social&color=white)](https://github.com/apache/zeppelin/stargazers)  
+- **[Apache Zeppelin](https://github.com/apache/zeppelin)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/zeppelin?style=social&color=white)](https://github.com/apache/zeppelin/stargazers)  
   Web-based polyglot workbook enabling interactive data ingestion, analytics, and collaborative visualization across Apache Spark, Flink, JDBC/SQL, Python, and R.
 
-- **[Papermill](https://github.com/nteract/papermill)** [![GitHub stars](https://img.shields.io/github/stars/nteract/papermill?style=social&color=white)](https://github.com/nteract/papermill/stargazers)  
+- **[Papermill](https://github.com/nteract/papermill)** [![GitHub_Stars](https://img.shields.io/github/stars/nteract/papermill?style=social&color=white)](https://github.com/nteract/papermill/stargazers)  
   Open-source tool for parameterizing, executing, and scheduling data science workbooks as automated production pipeline steps.
 
-- **[Quarto](https://github.com/quarto-dev/quarto-cli)** [![GitHub stars](https://img.shields.io/github/stars/quarto-dev/quarto-cli?style=social&color=white)](https://github.com/quarto-dev/quarto-cli/stargazers)  
+- **[Quarto](https://github.com/quarto-dev/quarto-cli)** [![GitHub_Stars](https://img.shields.io/github/stars/quarto-dev/quarto-cli?style=social&color=white)](https://github.com/quarto-dev/quarto-cli/stargazers)  
   Open-source scientific and technical publishing system converting Jupyter, R Markdown, and Observable workbooks into reproducible reports, dashboards, and books.
 
-- **[Livebook](https://github.com/livebook-dev/livebook)** [![GitHub stars](https://img.shields.io/github/stars/livebook-dev/livebook?style=social&color=white)](https://github.com/livebook-dev/livebook/stargazers)  
+- **[Livebook](https://github.com/livebook-dev/livebook)** [![GitHub_Stars](https://img.shields.io/github/stars/livebook-dev/livebook?style=social&color=white)](https://github.com/livebook-dev/livebook/stargazers)  
   Interactive and collaborative code workbook for Elixir featuring real-time multiplayer editing, smart cells for ML/SQL, and reproducible Live Markdown persistence.
 
-- **[Panel (HoloViz)](https://github.com/holoviz/panel)** [![GitHub stars](https://img.shields.io/github/stars/holoviz/panel?style=social&color=white)](https://github.com/holoviz/panel/stargazers)  
+- **[Panel (HoloViz)](https://github.com/holoviz/panel)** [![GitHub_Stars](https://img.shields.io/github/stars/holoviz/panel?style=social&color=white)](https://github.com/holoviz/panel/stargazers)  
   High-level app and dashboarding solution for Python that turns Jupyter notebooks and exploratory scripts into interactive web apps.
 
-- **[lakeFS](https://github.com/treeverse/lakeFS)** [![GitHub stars](https://img.shields.io/github/stars/treeverse/lakeFS?style=social&color=white)](https://github.com/treeverse/lakeFS/stargazers)  
+- **[lakeFS](https://github.com/treeverse/lakeFS)** [![GitHub_Stars](https://img.shields.io/github/stars/treeverse/lakeFS?style=social&color=white)](https://github.com/treeverse/lakeFS/stargazers)  
   Open-source data version control for data lakes providing Git-like branching, committing, and merging alongside collaborative workbooks.
 
-- **[Pluto.jl](https://github.com/fonsp/Pluto.jl)** [![GitHub stars](https://img.shields.io/github/stars/fonsp/Pluto.jl?style=social&color=white)](https://github.com/fonsp/Pluto.jl/stargazers)  
+- **[Pluto.jl](https://github.com/fonsp/Pluto.jl)** [![GitHub_Stars](https://img.shields.io/github/stars/fonsp/Pluto.jl?style=social&color=white)](https://github.com/fonsp/Pluto.jl/stargazers)  
   Lightweight, reactive workbook for Julia where cells automatically re-execute in topological DAG order and persist as clean, reproducible Julia files.
 
-- **[JupyterLite](https://github.com/jupyterlite/jupyterlite)** [![GitHub stars](https://img.shields.io/github/stars/jupyterlite/jupyterlite?style=social&color=white)](https://github.com/jupyterlite/jupyterlite/stargazers)  
+- **[JupyterLite](https://github.com/jupyterlite/jupyterlite)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyterlite/jupyterlite?style=social&color=white)](https://github.com/jupyterlite/jupyterlite/stargazers)  
   WebAssembly-powered Jupyter distribution running completely inside the web browser without requiring a central server or Python backend.
 
-- **[Polynote](https://github.com/polynote/polynote)** [![GitHub stars](https://img.shields.io/github/stars/polynote/polynote?style=social&color=white)](https://github.com/polynote/polynote/stargazers)  
+- **[Polynote](https://github.com/polynote/polynote)** [![GitHub_Stars](https://img.shields.io/github/stars/polynote/polynote?style=social&color=white)](https://github.com/polynote/polynote/stargazers)  
   Polyglot workbook environment created by Netflix supporting reproducible Scala, Python, and SQL execution with first-class Apache Spark integration and isolated scopes.
 
-- **[Jupyter AI](https://github.com/jupyterlab/jupyter-ai)** [![GitHub stars](https://img.shields.io/github/stars/jupyterlab/jupyter-ai?style=social&color=white)](https://github.com/jupyterlab/jupyter-ai/stargazers)  
+- **[Jupyter AI](https://github.com/jupyterlab/jupyter-ai)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyterlab/jupyter-ai?style=social&color=white)](https://github.com/jupyterlab/jupyter-ai/stargazers)  
   Official generative AI extension for JupyterLab integrating local and cloud LLMs directly into collaborative workbook cells.
 
-- **[Positron](https://github.com/posit-dev/positron)** [![GitHub stars](https://img.shields.io/github/stars/posit-dev/positron?style=social&color=white)](https://github.com/posit-dev/positron/stargazers)  
+- **[Positron](https://github.com/posit-dev/positron)** [![GitHub_Stars](https://img.shields.io/github/stars/posit-dev/positron?style=social&color=white)](https://github.com/posit-dev/positron/stargazers)  
   Next-generation extensible data science IDE built by Posit for polyglot Python and R exploratory workflows.
 
-- **[Observable Framework](https://github.com/observablehq/framework)** [![GitHub stars](https://img.shields.io/github/stars/observablehq/framework?style=social&color=white)](https://github.com/observablehq/framework/stargazers)  
+- **[Observable Framework](https://github.com/observablehq/framework)** [![GitHub_Stars](https://img.shields.io/github/stars/observablehq/framework?style=social&color=white)](https://github.com/observablehq/framework/stargazers)  
   Open-source static-site generator for reactive data apps, dashboards, and reports using Markdown, JavaScript, SQL, and Python data loaders.
 
-- **[nbdime](https://github.com/jupyter/nbdime)** [![GitHub stars](https://img.shields.io/github/stars/jupyter/nbdime?style=social&color=white)](https://github.com/jupyter/nbdime/stargazers)  
+- **[nbdime](https://github.com/jupyter/nbdime)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyter/nbdime?style=social&color=white)](https://github.com/jupyter/nbdime/stargazers)  
   Content-aware diffing and three-way merging tools built specifically for resolving Git branch conflicts in `.ipynb` workbooks.
 
-- **[Hamilton (DAGWorks)](https://github.com/DAGWorks-Inc/hamilton)** [![GitHub stars](https://img.shields.io/github/stars/DAGWorks-Inc/hamilton?style=social&color=white)](https://github.com/DAGWorks-Inc/hamilton/stargazers)  
+- **[Hamilton (DAGWorks)](https://github.com/DAGWorks-Inc/hamilton)** [![GitHub_Stars](https://img.shields.io/github/stars/DAGWorks-Inc/hamilton?style=social&color=white)](https://github.com/DAGWorks-Inc/hamilton/stargazers)  
   Declarative Python micro-framework transforming standard functions into self-documenting, visual dataflow DAGs with built-in lineage and caching.
 
-- **[Databricks CLI](https://github.com/databricks/cli)** [![GitHub stars](https://img.shields.io/github/stars/databricks/cli?style=social&color=white)](https://github.com/databricks/cli/stargazers)  
+- **[Databricks CLI](https://github.com/databricks/cli)** [![GitHub_Stars](https://img.shields.io/github/stars/databricks/cli?style=social&color=white)](https://github.com/databricks/cli/stargazers)  
   Open-source CLI and Databricks Asset Bundles tooling for packaging, testing, and deploying multi-notebook data workflows across cloud environments.
 
-- **[Nebari](https://github.com/nebari-dev/nebari)** [![GitHub stars](https://img.shields.io/github/stars/nebari-dev/nebari?style=social&color=white)](https://github.com/nebari-dev/nebari/stargazers)  
+- **[Nebari](https://github.com/nebari-dev/nebari)** [![GitHub_Stars](https://img.shields.io/github/stars/nebari-dev/nebari?style=social&color=white)](https://github.com/nebari-dev/nebari/stargazers)  
   Opinionated, open-source cloud data science platform deploying collaborative JupyterHub, Dask, Argo Workflows, and conda-store environments on Kubernetes.
 
 > 💡 **Sovereign Stack Tip:** Combine **Nebari / JupyterHub** or **marimo**, **Kedro / Hamilton** (DAG lineage), **lakeFS** (versioned datasets), and **Dagster** for a fully open-source alternative to enterprise Code Workbooks.

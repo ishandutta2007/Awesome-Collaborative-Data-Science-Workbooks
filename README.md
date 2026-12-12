@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Foundry Code Workbooks](https://palantir.com)**  
-
-  Visual, graph-based analytical workbook environment inside Palantir Foundry enabling teams to chain Python, R, and SQL transformations with full data lineage, branching, and dataset materialization.
-
-
-
-- **[Databricks Notebooks](https://databricks.com)**  
-
-  Enterprise collaborative multi-language (Python, SQL, Scala, R) workbook environment featuring real-time co-authoring, Unity Catalog lineage, and serverless Spark/GPU compute.
-
-
-
-- **[Google Colab Enterprise](https://google.com)**  
-
-  Managed collaborative notebook workspace on Google Cloud combining interactive execution with IAM security, BigQuery integration, and dedicated GPUs/TPUs.
-
-
-
-- **[Hex](https://hex.tech)**  
-
-  Collaborative analytics workbook uniting chained SQL and Python cells, reactive DAG execution, AI assistance, and interactive published data apps.
-
-
-
-- **[Deepnote](https://deepnote.com)**  
-
-  Cloud-native collaborative data science workbook featuring multiplayer editing, native SQL blocks, warehouse integrations, and instant dashboard publishing.
-
-
-
-- **[Posit Workbench](https://posit.co)**  
-
-  Enterprise data science platform providing centralized, collaborative access to RStudio Pro, JupyterLab, Jupyter Notebook, and VS Code with scalable cluster compute.
-
-
-
-- **[Observable](https://observablehq.com)**  
-
-  Reactive JavaScript and SQL data visualization workbook and canvas built for collaborative exploration, D3/Plot charting, and live analytical apps.
-
-
-
-- **[Count](https://count.co)**  
-
-  Collaborative visual data canvas combining SQL/Python workbook cells, live warehouse querying, and infinite-whiteboard DAG modeling for analytics teams.
-
-
-
-- **[JupyterHub (Managed Cloud Distributions)](https://jupyter.org)**  
-
-  Multi-tenant cloud notebook infrastructure (such as Saturn Cloud and Nebari Cloud) providing hosted collaborative JupyterLab workspaces and elastic compute.
-
-
-
-- **[Noteable (Legacy / Open-Source Lineage)](https://noteable.io)**  
-
-  Collaborative cloud notebook pioneer known for no-code data visualization, real-time commenting, and LLM plugin integrations (whose core architecture inspired open-source notebook extensions).
+| Platform | Description | Starting Pricing | Free Tier Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google Colab Enterprise](https://google.com)** | Managed collaborative notebook workspace on Google Cloud combining interactive execution with IAM security, BigQuery integration, and dedicated GPUs/TPUs. | $0.03–$0.05/hr+ (pay-as-you-go GCP machine types + GPU/TPU rates; consumer Colab Pro starts at $9.99/mo) | $300 GCP free trial credits for 90 days (no dedicated Colab Enterprise free tier; consumer Colab has $0 free tier with dynamic GPU/CPU session limits) | ~$3.25T–$3.3T market cap; ~$402.8B FY2025 revenue (Alphabet) |
+| **[Palantir Foundry Code Workbooks](https://palantir.com)** | Visual, graph-based analytical workbook environment inside Palantir Foundry enabling teams to chain Python, R, and SQL transformations with full data lineage, branching, and dataset materialization. | ~$500,000+/yr (initial mid-market/enterprise multi-year platform subscriptions) | Free forever Developer Tier (Build with AIP/Foundry) with fixed compute-seconds and storage caps | ~$350B–$450B market cap; ~$4.48B FY2025 revenue |
+| **[Databricks Notebooks](https://databricks.com)** | Enterprise collaborative multi-language (Python, SQL, Scala, R) workbook environment featuring real-time co-authoring, Unity Catalog lineage, and serverless Spark/GPU compute. | $0.07/DBU+ (consumption-based DBU pricing, varies by workload and cloud) | Free forever Databricks Free Edition (serverless-only, daily usage caps, non-commercial); or 14-day Free Trial with up to $400 in usage credits | ~$190B–$225B valuation; $7B+ ARR |
+| **[Hex](https://hex.tech)** | Collaborative analytics workbook uniting chained SQL and Python cells, reactive DAG execution, AI assistance, and interactive published data apps. | $36/editor/mo (Professional); $75/editor/mo (Team) | Free forever Community tier: 1 editor seat, unlimited viewers, max 5 projects, small shared compute, no scheduled runs, capped Hex AI actions | ~$1.2B valuation (~$271M+ funding) |
+| **[Posit Workbench](https://posit.co)** | Enterprise data science platform providing centralized, collaborative access to RStudio Pro, JupyterLab, Jupyter Notebook, and VS Code with scalable cluster compute. | ~$1,500+/user/yr (enterprise self-hosted license, quote-based by concurrent users) | 30-day full-feature enterprise free trial (self-hosted; user pays underlying cloud infrastructure costs) | ~$700M–$800M est. valuation; ~$50M–$100M est. annual revenue |
+| **[Observable](https://observablehq.com)** | Reactive JavaScript and SQL data visualization workbook and canvas built for collaborative exploration, D3/Plot charting, and live analytical apps. | $22–$25/mo (Pro); $40–$45/editor/mo (Team) | Free forever Individual tier: public notebooks, 1 GB/mo file attachments, 50 min/mo compute, restricted daily AI tokens, watermarked embeds | ~$142M valuation (Series B); ~$5M–$25M est. revenue |
+| **[Deepnote](https://deepnote.com)** | Cloud-native collaborative data science workbook featuring multiplayer editing, native SQL blocks, warehouse integrations, and instant dashboard publishing. | $39/editor/mo billed annually ($49/mo monthly) for Team plan | Free forever tier: up to 3 editors, unlimited viewers, max 5 projects, 5 GB RAM / 2 vCPU basic machines, 7-day revision history, ~10 AI completions/mo | ~$96M est. valuation (~$23.8M funding) |
+| **[Count](https://count.co)** | Collaborative visual data canvas combining SQL/Python workbook cells, live warehouse querying, and infinite-whiteboard DAG modeling for analytics teams. | ~$30–$50/editor/mo (Pro tier, up to 75 workspace users) | Free forever tier: up to 5 workspace users, 1 project, max 3 canvases, no scheduled reports or agent automations | ~$14M total funding (private, valuation undisclosed) |
+| **[JupyterHub (Managed Cloud Distributions)](https://jupyter.org)** | Multi-tenant cloud notebook infrastructure (such as Saturn Cloud and Nebari Cloud) providing hosted collaborative JupyterLab workspaces and elastic compute. | ~$0.05/hr+ pay-as-you-go compute + ~$0.10/GB/mo storage (Saturn Cloud Hosted Pro); Enterprise from $1,000/mo | Free forever Hosted Free tier (Saturn Cloud): up to 150 free compute hours/month (CPU/GPU) with persistent storage limits and idle timeouts | ~$9.5M total funding; ~$4.6M+ est. ARR (Saturn Cloud) |
+| **[Noteable (Legacy / Open-Source Lineage)](https://noteable.io)** | Collaborative cloud notebook pioneer known for no-code data visualization, real-time commenting, and LLM plugin integrations (whose core architecture inspired open-source notebook extensions). | $0 (Discontinued; service shut down Dec 2023) | Discontinued (shut down Dec 2023; previously offered a free forever tier for individual cloud notebooks) | $0 (Shut down Dec 2023) |
 
 
 
